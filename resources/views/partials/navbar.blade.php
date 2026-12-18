@@ -4,16 +4,16 @@
 
         <a href="/" class="logo d-flex align-items-center">
             <img src="{{ asset('assets/img/logo.png') }}" alt="TransLife By Nafi'">
-            <span>MangoTek</span>
+            <span>MangoLab</span>
         </a>
 
         <nav id="navbar" class="navbar">
             <ul>
-                <li><a class="nav-link scrollto" href="/">Home</a></li>
+                <li><a class="nav-link scrollto active" href="/">Home</a></li>
                 <li><a class="nav-link scrollto" href="/#about">About</a></li>
                 <li><a class="nav-link scrollto" href="/#features">Services</a></li>
                 <li><a class="nav-link scrollto" href="/#team">Team</a></li>
-                {{-- <li class="dropdown"><a href="#"><span>Fitur</span> <i class="bi bi-chevron-down"></i></a>
+                <li class="dropdown"><a href="#"><span>Fitur</span> <i class="bi bi-chevron-down"></i></a>
                     <ul>
                         <li><a href="/portofolio">Portofolio</a></li>
                         <li class="dropdown"><a href="#"><span>Sosmed</span> <i
@@ -32,7 +32,7 @@
                         <li><a href="#">Blog Galery</a></li>
                         <li><a href="#">Spotify</a></li>
                     </ul>
-                </li> --}}
+                </li>
                 <li><a class="nav-link scrollto" href="#contact">Contact</a></li>
 
                 {{-- Sementara fitur login dinonaktifkan --}}
@@ -42,8 +42,6 @@
                 <li><a class="getstarted scrollto" href="/sso">Log In</a></li>
                 @endauth --}}
                 {{-- SSO --}}
-
-                <li><a class="getstarted scrollto" href="/blog">Project</a></li>
                 
             </ul>
             <i class="bi bi-list mobile-nav-toggle"></i>
